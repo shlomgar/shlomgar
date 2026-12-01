@@ -1,0 +1,127 @@
+body{
+  background: linear-gradient(darkslategray, #111111);
+}
+
+p{
+    font-family: "Eater", "Segoe UI";
+    border-style:outset;
+    border-color: darkslategray;
+    text-align: center;
+    color: aliceblue;
+}
+
+hr{
+    border-color: darkslategray;
+}
+
+.logo{
+    display: block;
+    margin-inline: auto;
+}
+
+
+.navbar {
+    list-style-type: none;
+    background-color: #000000;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    border: 2px solid darkslategray;
+    border-radius: 0px;
+
+    width: fit-content;
+    margin: 20px auto;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-family: "Eater";
+    padding: 10px 18px;
+    border-radius: 0px;
+    transition: 0.2s;
+}
+
+.navbar a:hover {
+    background-color: #527c60;
+    color: white;
+}
+
+
+
+
+/* GAME CONTAINER */
+
+.game-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* INDIVIDUAL GAME CARDS */
+
+.game {
+    background-color: #263b32;
+    border: 2px solid darkslategray;
+    border-radius: 0px;
+
+    width: 250px;
+    padding: 15px;
+
+    text-align: center;
+
+    transition: 0.2s;
+}
+
+
+
+/* GAME THUMBNAILS */
+
+.game img {
+
+    height: 170px;
+    object-fit: fill;
+    border-radius: 0px;
+}
+
+/* GAME TITLES */
+
+.game h3 {
+    color: white;
+    margin-bottom: 5px;
+    font-family: "Eater";
+}
+
+/* GAME RELEASE DATES */
+
+.game .release-date {
+    font-family: Segoe UI;
+    font-size: 12px;
+    color: #a9b5ad;
+
+    margin-top: 0;
+    margin-bottom: 15px;
+
+    border: none;
+}
+
+.game-player {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.game-player iframe {
+    width: 100%;
+    max-width: 970px;
+    aspect-ratio: 970 / 804;
+    height: auto;
+    border: none;
+}
